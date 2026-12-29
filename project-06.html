@@ -83,6 +83,9 @@
     .cs-outcome-text { font-size: 0.8125rem; font-weight: 400; color: rgba(245,243,239,0.5); line-height: 1.5; }
     @media (max-width: 900px) { :root { --pad: 2rem; } .cs-grid { grid-template-columns: 1fr; gap: 2.5rem; } .cs-metrics { grid-template-columns: repeat(2,1fr); } .cs-outcomes { grid-template-columns: 1fr 1fr; } .cs-img-row { grid-template-columns: 1fr; } }
     @media (max-width: 600px) { :root { --pad: 1.25rem; --nav-h: 68px; } .nav-logo svg { height: 44px; width: 44px; } .nav-links { display: none; } .cs-metrics { grid-template-columns: 1fr 1fr; } .cs-outcomes { grid-template-columns: 1fr; } }
+      .btn-split { position: relative; z-index: 1; display: inline-flex; flex-direction: column; overflow: hidden; height: 1.15em; line-height: 1.15em; pointer-events: none; }
+    .bs-top, .bs-bot { display: block; }
+    .bs-bot { position: absolute; inset-inline-start: 0; top: 100%; }
   </style>
 </head>
 <body>
@@ -120,7 +123,7 @@
     </div>
     <div class="proj-page-hd">
       <div class="proj-page-hd-inner">
-        <span class="proj-page-num">06</span>
+        <span class="proj-page-num">02</span>
         <div class="proj-page-meta">
           <span class="proj-page-cat">UX Strategy · Design Systems · Component Definition · Research</span>
           <h1 class="proj-page-title">Autodesk — UX Strategy & Component Definition at Scale</h1>
@@ -148,8 +151,8 @@
           <div class="cs-metric-l" data-t-html="cs06.m2l">Product teams<br>aligned</div>
         </div>
         <div class="cs-metric">
-          <div class="cs-metric-n">↑</div>
-          <div class="cs-metric-l" data-t-html="cs06.m3l">Design velocity<br>across squads</div>
+          <div class="cs-metric-n">60%+</div>
+          <div class="cs-metric-l" data-t-html="cs06.m3l">Components with duplicate<br>variants, found in audit</div>
         </div>
         <div class="cs-metric">
           <div class="cs-metric-n">Scale</div>
@@ -242,7 +245,7 @@
         <a href="about.html">About</a>
         <a href="cv.html">CV</a>
         <a href="mailto:martinmind.dg@gmail.com">Email</a>
-        <a href="https://linkedin.com/in/martinlarosa" target="_blank">LinkedIn</a>
+        <a href="https://linkedin.com/in/martin-la-rosa-8b598a52" target="_blank">LinkedIn</a>
       </div>
     </div>
   </footer>
@@ -254,7 +257,7 @@
       'nav.home':'Home','nav.about':'About','nav.cv':'CV','nav.cta':'Get in touch',
       'cs.impact':'Impact & Outcomes',
       'cs06.tag1':'Product Designer','cs06.tag2':'UX Strategy','cs06.tag3':'Design Systems',
-      'cs06.m1l':'Components<br>defined & shipped','cs06.m2l':'Product teams<br>aligned','cs06.m3l':'Design velocity<br>across squads','cs06.m4l':'Enterprise-level<br>UX system',
+      'cs06.m1l':'Components<br>defined & shipped','cs06.m2l':'Product teams<br>aligned','cs06.m3l':'Components with duplicate<br>variants, found in audit','cs06.m4l':'Enterprise-level<br>UX system',
       'cs06.stmt':'At Autodesk, scale is the challenge. With multiple product teams and a complex component ecosystem, <strong>the real work is creating a shared language — not just building UI, but defining how decisions get made and communicated.</strong>',
       'cs06.cap1':'Design system in context — components structured for multi-team adoption and product consistency',
       'cs06.cap2':'Benchmark & audit — mapping competitor patterns and internal inconsistencies to guide component strategy',
@@ -283,7 +286,7 @@
       'nav.home':'Inicio','nav.about':'Sobre mí','nav.cv':'CV','nav.cta':'Contáctame',
       'cs.impact':'Impacto & Resultados',
       'cs06.tag1':'Product Designer','cs06.tag2':'Estrategia UX','cs06.tag3':'Design Systems',
-      'cs06.m1l':'Componentes<br>definidos y entregados','cs06.m2l':'Equipos de producto<br>alineados','cs06.m3l':'Velocidad de diseño<br>entre squads','cs06.m4l':'Sistema UX<br>enterprise a escala',
+      'cs06.m1l':'Componentes<br>definidos y entregados','cs06.m2l':'Equipos de producto<br>alineados','cs06.m3l':'Componentes con variantes<br>duplicadas, según auditoría','cs06.m4l':'Sistema UX<br>enterprise a escala',
       'cs06.stmt':'En Autodesk, la escala es el desafío. Con múltiples equipos de producto y un ecosistema complejo de componentes, <strong>el trabajo real es crear un lenguaje compartido — no solo construir UI, sino definir cómo se toman y comunican las decisiones.</strong>',
       'cs06.cap1':'Sistema de diseño en contexto — componentes estructurados para adopción multi-equipo y consistencia de producto',
       'cs06.cap2':'Benchmark & auditoría — mapeo de patrones competidores e inconsistencias internas para guiar la estrategia de componentes',
